@@ -1,0 +1,73 @@
+{
+  "name": "FounderSales",
+  "version": "1.0.0",
+  "description": "Plugin Claude vertical pour solo founders B2B. Couvre l'intégralité du workflow outbound : définir son ICP, sourcer des leads, les qualifier, rédiger les messages, planifier les relances, préparer les calls, débriefer et envoyer une proposition commerciale.",
+  "author": "Mehdi — AVANTIS Partner & Conseils / VibeCraft",
+  "license": "Commercial — one-shot 79 EUR",
+  "homepage": "https://vibecraft.fr",
+  "target": "Solo founder B2B early stage, 0-15k MRR, vibe coder",
+  "skills": [
+    {
+      "name": "fs-icp",
+      "file": "commands/fs-icp/SKILL.md",
+      "description": "Définir un ICP B2B actionnable"
+    },
+    {
+      "name": "fs-find",
+      "file": "commands/fs-find/SKILL.md",
+      "description": "Sourcer 20 à 50 leads qualifiés sur un canal"
+    },
+    {
+      "name": "fs-qualify",
+      "file": "commands/fs-qualify/SKILL.md",
+      "description": "Scorer la douleur d'un lead unique sur 10"
+    },
+    {
+      "name": "fs-outreach",
+      "file": "commands/fs-outreach/SKILL.md",
+      "description": "Rédiger 3 variantes de message outreach personnalisé"
+    },
+    {
+      "name": "fs-sequence",
+      "file": "commands/fs-sequence/SKILL.md",
+      "description": "Planifier une séquence de relance 4 touches / 14 jours"
+    },
+    {
+      "name": "fs-prep",
+      "file": "commands/fs-prep/SKILL.md",
+      "description": "Préparer un call découverte avec agenda et questions MEDDIC"
+    },
+    {
+      "name": "fs-debrief",
+      "file": "commands/fs-debrief/SKILL.md",
+      "description": "Débriefer un call et scorer MEDDIC avec next steps"
+    },
+    {
+      "name": "fs-offer",
+      "file": "commands/fs-offer/SKILL.md",
+      "description": "Générer une proposition commerciale post-call"
+    }
+  ],
+  "dependencies_optional": [
+    {
+      "name": "reddit-mmn",
+      "used_by": "fs-find",
+      "description": "Scoring Reddit avancé 9 signaux. Si absent, fs-find utilise le scoring générique 5 signaux."
+    },
+    {
+      "name": "brevo-outreach",
+      "used_by": ["fs-outreach", "fs-sequence"],
+      "description": "Envoi SMTP avec logging anti-doublon. Si absent, les messages sont produits pour copier-coller manuel."
+    }
+  ],
+  "references": [
+    "references/channels.md",
+    "references/meddic.md",
+    "references/cold-email-patterns.md",
+    "references/objection-handling.md",
+    "references/scoring-rubric.md"
+  ],
+  "workflow": "/fs-icp > /fs-find > /fs-qualify > /fs-outreach > /fs-sequence > /fs-prep > /fs-debrief > /fs-offer",
+  "compatibility": ["Claude Code", "Claude.ai", "Synapse/Hermes via dynamic skill registry"],
+  "created": "2026-04-21"
+}
