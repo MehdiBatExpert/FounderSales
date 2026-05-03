@@ -96,6 +96,17 @@ FounderSales = B2B outbound prospecting for solo founders. That's it.
 
 ---
 
+## VibeCraft ecosystem
+
+FounderSales covers outbound sales. Companion packs for the rest of the GTM stack:
+
+| Pack | Skills | Focus |
+|---|---|---|
+| [MarketingPilot](https://github.com/MehdiBatExpert/MarketingPilot) | 10 skills | Copy, conversion, launch, retention |
+| GrowthPilot *(coming soon)* | 5 skills | Competitive intel, community, lead magnets |
+
+---
+
 ## License
 
 Commercial — [Gumroad](https://mehdibuilds.gumroad.com) · 79 EUR one-shot
